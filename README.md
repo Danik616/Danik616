@@ -9,7 +9,7 @@
 
 ### 💻 Desarrollo & Cloud
 
-- 🔭 Construyendo infraestructura AWS y apps fullstack (Java/Spring Boot, Node.js, React) para [Litigando](https://www.litigando.com/) y proyectos propios como **Migo Labs**
+- 🔭 Construyendo infraestructura AWS y apps fullstack (Java/Spring Boot, Node.js, React) para [Litigando](https://www.litigando.com/) y proyectos propios como [**Migo Labs**](https://con-migo.com)
 - ⚙️ Stack principal: Java, Spring Boot, Node.js, TypeScript, React, AWS, Docker
 
 ### 🛡️ Ciberseguridad
