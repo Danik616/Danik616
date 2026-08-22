@@ -32,13 +32,3 @@
   <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,ts,js,react,py,aws,docker,mongodb,mysql,git,linux,kotlin" alt="Skills" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Danik616&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danik616&layout=compact&theme=tokyonight&count_private=true&hide_border=true" alt="Top Langs" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Danik616&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
