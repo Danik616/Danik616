@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="t d">
+  <title id="t">Daniel Vargas — Backend &amp; Cloud Engineer</title>
+  <desc id="d">Banner de perfil: nombre, rol y especialidades</desc>
+  <rect width="1200" height="200" rx="16" fill="#151021"/>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="16" fill="none" stroke="#2E2545"/>
+  <rect x="56" y="52" width="6" height="96" rx="3" fill="#9A72F0"/>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="88" y="98" font-size="48" font-weight="700" fill="#F3F0FA">Daniel Felipe Vargas</text>
+    <text x="88" y="138" font-size="24" font-weight="600" fill="#B395F5">Backend &amp; Cloud Engineer · AWS Serverless · DevSecOps</text>
+  </g>
+  <g fill="#9A72F0">
+    <circle cx="1080" cy="68" r="5" opacity="0.9"/>
+    <circle cx="1112" cy="68" r="5" opacity="0.55"/>
+    <circle cx="1144" cy="68" r="5" opacity="0.25"/>
+    <circle cx="1080" cy="100" r="5" opacity="0.55"/>
+    <circle cx="1112" cy="100" r="5" opacity="0.25"/>
+    <circle cx="1080" cy="132" r="5" opacity="0.25"/>
+  </g>
+</svg>
