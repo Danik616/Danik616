@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danik616"><img src="https://img.shields.io/badge/LinkedIn-danik616-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://wa.me/Danik616?text=Hola%20Daniel%2C%20vi%20tu%20perfil%20de%20GitHub%20y%20me%20interesa%20hablar%20contigo."><img src="https://img.shields.io/badge/WhatsApp-@Danik616-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp @Danik616" /></a>
   <a href="https://con-migo.com"><img src="https://img.shields.io/badge/Migo_Labs-con--migo.com-6C3FC7?style=for-the-badge" alt="Migo Labs" /></a>
   <a href="https://lumy.legal"><img src="https://img.shields.io/badge/LUMY-lumy.legal-1E1E2E?style=for-the-badge" alt="LUMY" /></a>
   <img src="https://img.shields.io/badge/Bogot%C3%A1-Colombia-5A5A7A?style=for-the-badge" alt="Bogotá, Colombia" />
